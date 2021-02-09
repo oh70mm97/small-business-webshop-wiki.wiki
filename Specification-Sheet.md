@@ -16,7 +16,7 @@
 * should a user be able to change the logon provider, e.g. to switch from local logon to Google logon
 
 ### Required User Data:
-* given Name
+* given name
 * surname
 * e-mail
 * telephone number, either mobile or landline
