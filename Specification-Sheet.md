@@ -11,3 +11,6 @@
 * each user is identified by the provided e-mail
 * after registration a confirmation e-mail is sent to the provided e-mail to make sure the e-mail is valid
 * if confirmed an info mail is sent to shop owner that a new user has registered
+
+#### Questions:
+* is user able to change the logon provider, e.g. to switch from local logon to Google logon
