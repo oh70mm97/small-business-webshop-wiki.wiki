@@ -1,6 +1,6 @@
 # Specification Sheet
 
-## User management
+## User Management
 
 ### User Registration
 * generally a self registration is possible
