@@ -12,7 +12,7 @@
 * after registration a confirmation e-mail is sent to the provided e-mail to make sure the e-mail is valid
 * if confirmed an info mail is sent to shop owner that a new user has registered
 
-#### Questions:
+##### Questions:
 * should a user be able to change the logon provider, e.g. to switch from local logon to Google logon
 
 ### Required User Data:
@@ -20,7 +20,7 @@
 * surname
 * e-mail
 * telephone number, either mobile or landline
-* delivery address including:
+* shipping address including:
   * Name
   * street address
   * ZIP
@@ -36,3 +36,9 @@
   * invoice
   * credit card
   * paypal
+
+#### User Data Options
+* each user can have one or more invoice addresses
+* but just one default invoice address
+* each user can have one or more shipping addresses but just one default shipping address
+##### Questions:
