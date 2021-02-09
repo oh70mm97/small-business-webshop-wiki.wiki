@@ -26,3 +26,13 @@
   * ZIP
   * locality
   * country
+* invoice address including:
+  * Name
+  * street address
+  * ZIP
+  * locality
+  * country
+* payment options:
+  * invoice
+  * credit card
+  * paypal
