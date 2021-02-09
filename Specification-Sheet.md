@@ -42,7 +42,8 @@
 * but just one default invoice address
 * each user can have one or more shipping addresses
 * but just one default shipping address
-* each user must one default invoice address
-* each user must one default shipping address
+* each user must have one default invoice address
+* each user must have one default shipping address
 
 ##### Questions and Discussion:
+* are all of the above mentioned specifications configurable?
