@@ -47,3 +47,5 @@
 
 ##### Questions and Discussion:
 * are all of the above mentioned specifications configurable?
+* should the telephone number be checked, too?
+* if yes, then how? By sending an SMS requesting a response?
