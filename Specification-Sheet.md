@@ -14,3 +14,15 @@
 
 #### Questions:
 * should a user be able to change the logon provider, e.g. to switch from local logon to Google logon
+
+### Required User Data:
+* given Name
+* surname
+* e-mail
+* telephone number, either mobile or landline
+* delivery address including:
+  * Name
+  * street address
+  * ZIP
+  * locality
+  * country
