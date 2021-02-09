@@ -13,4 +13,4 @@
 * if confirmed an info mail is sent to shop owner that a new user has registered
 
 #### Questions:
-* should a user able to change the logon provider, e.g. to switch from local logon to Google logon
+* should a user be able to change the logon provider, e.g. to switch from local logon to Google logon
