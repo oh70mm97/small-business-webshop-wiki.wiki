@@ -14,7 +14,7 @@
 
 ##### Questions and Discussion:
 * should a user be able to change the logon provider, e.g. to switch from local logon to Google logon?
-* should we allow Facebook?
+* should we allow Facebook and Twitter?
 
 ### Required User Data:
 * given name
