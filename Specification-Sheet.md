@@ -13,7 +13,8 @@
 * if confirmed an info mail is sent to shop owner that a new user has registered
 
 ##### Questions and Discussion:
-* should a user be able to change the logon provider, e.g. to switch from local logon to Google logon
+* should a user be able to change the logon provider, e.g. to switch from local logon to Google logon?
+* should we allow Facebook?
 
 ### Required User Data:
 * given name
