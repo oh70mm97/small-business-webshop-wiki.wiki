@@ -12,7 +12,7 @@
 * after registration a confirmation e-mail is sent to the provided e-mail to make sure the e-mail is valid
 * if confirmed an info mail is sent to shop owner that a new user has registered
 
-##### Questions and Discussion:
+##### Questions:
 * should a user be able to change the logon provider, e.g. to switch from local logon to Google logon?
 * should we allow Facebook and Twitter?
 
@@ -46,7 +46,7 @@
 * each user must have one default invoice address
 * each user must have one default shipping address
 
-##### Questions and Discussion:
+##### Questions:
 * are all of the above mentioned specifications configurable?
 * should the telephone number be checked, too?
 * if yes, then how? By sending an SMS requesting a response?
