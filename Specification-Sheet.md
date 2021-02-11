@@ -20,7 +20,6 @@
 * given name
 * surname
 * e-mail
-* telephone number, either mobile or landline
 * shipping address including:
   * Name
   * street address
@@ -37,6 +36,10 @@
   * invoice
   * credit card
   * paypal
+
+### Optional User Data
+* telephone number, either mobile or landline
+* if the telephone number is required is configurable per web shop
 
 #### User Data Options
 * each user can have one or more invoice addresses
