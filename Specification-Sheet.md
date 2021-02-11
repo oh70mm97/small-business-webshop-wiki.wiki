@@ -12,7 +12,7 @@
 * after registration a confirmation e-mail is sent to the provided e-mail to make sure the e-mail is valid
 * if confirmed an info mail is sent to shop owner that a new user has registered
 
-##### Questions:
+#### Questions:
 * should a user be able to change the logon provider, e.g. to switch from local logon to Google logon?
 * should we allow Facebook and Twitter?
 
@@ -41,7 +41,7 @@
 * telephone number, either mobile or landline
 * if the telephone number is required is configurable per web shop
 
-#### User Data Options
+### User Data Options
 * each user can have one or more invoice addresses
 * but just one default invoice address
 * each user can have one or more shipping addresses
@@ -49,6 +49,13 @@
 * each user must have one default invoice address
 * each user must have one default shipping address
 
-##### Questions:
+### Role Management
+* there are three roles:
+  * admin
+  * operator
+  * user
+* the roles are not hierarchical, so each role must be assigned, explicitly
+
+#### Questions:
 * should the telephone number be checked, too?
 * if yes, then how? By sending an SMS requesting a response?
